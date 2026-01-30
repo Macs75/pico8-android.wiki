@@ -3,7 +3,6 @@
 * [[Installation]]
 * [[Controller Mapping]]
 * [[ES-DE Integration]]
-* [[Configuration]]
 * [[Troubleshooting]]
 
 ### 🔗 Links
