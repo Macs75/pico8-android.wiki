@@ -5,7 +5,7 @@
 ### 🔗 Quick Links
 * [**Installation Guide**](Installation): How to get up and running.
 * [**Controller Mapping**](Controller-Mapping): How to configure buttons.
-* [**Frontends Integration**](Frontend-Integration): Using the app with ES-DE, Beacon Launcher, Daijishō.
+* [**Frontends Integration**](Frontend Integration): Using the app with ES-DE, Beacon Launcher, Daijishō.
 * [**Advanced Configuration**](Configuration): Shaders, Bezels, and Paths.
 * [**Troubleshooting**](Troubleshooting): Solutions for common issues.
 
