@@ -8,6 +8,7 @@ Ensure you are using the **Raspberry Pi** version of PICO-8, not the Windows, Ma
 **Permissions Error**
 
 > Android 11+ requires "All Files Access." Go to *Settings > Apps > pico8-android > Permissions* and ensure "Files and Media" is set to "Allow management of all files."
+> GammaOs seems to have some differences on how handles the permission compare to standard android. Someone solved like this when the app did not ask for permissions [#24](https://github.com/Macs75/pico8-android/issues/24)
 
 **Buttons are swapped**
 
