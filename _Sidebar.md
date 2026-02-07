@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Controller Mapping]]
-* [[ES-DE Integration]]
+* [[Frontends Integration]]
 * [[Troubleshooting]]
 
 ### 🔗 Links
