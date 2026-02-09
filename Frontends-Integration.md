@@ -1,5 +1,7 @@
 # Frontends Integration
 
+you can use your preferred frontend to launch pico-android carts. If you name a file Splore.p8 or Splore.p8.png it will launch the app in splore mode.
+
 ## ES-DE
 `pico8-android` can be used as a backend for **EmulationStation Desktop Edition**.
 
@@ -33,3 +35,6 @@ Beacon launcher can be configured to use pico8-andtroid adding the correct param
 ````
 am start -n io.wip.pico8/com.godot.game.GodotAppLauncher -a android.intent.action.VIEW -d {file_uri}
 ````
+
+## Daijishō
+Daijishō supports the application natively, they have already integrated it in their launch parameters.
