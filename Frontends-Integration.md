@@ -1,6 +1,9 @@
 # Frontends Integration
 
-you can use your preferred frontend to launch pico-android carts. If you name a file Splore.p8 or Splore.p8.png it will launch the app in splore mode.
+you can use your preferred frontend to launch pico-android carts. 
+
+> [!TIP]
+> If you name a file **Splore.p8** or **Splore.p8.png** it will launch the app in splore mode.
 
 ## ES-DE
 `pico8-android` can be used as a backend for **EmulationStation Desktop Edition**.
