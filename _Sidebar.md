@@ -3,6 +3,7 @@
 * [[Installation]]
 * [[Controller Mapping]]
 * [[Frontends Integration]]
+* [Advanced Configuration](Configuration)
 * [[Themes]]
 * [[Troubleshooting]]
 
