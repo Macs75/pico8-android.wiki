@@ -12,7 +12,11 @@ Ensure you are using the **Raspberry Pi** version of PICO-8, not the Windows, Ma
 
 **Buttons are swapped**
 
-> use the "Swap O/X on gamepads" option 
+> use the "Swap O/X on gamepads" option (save the configuration)
+
+**X and O registered at the same time when pressing a button on Retroid devices**
+
+> use the "Swap O/X on gamepads" option (save the configuration)
 
 **Buttons are send both X and O or neither**
 
